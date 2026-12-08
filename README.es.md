@@ -137,7 +137,7 @@ etiqueta [`good first issue`](../../issues?q=is%3Aissue+is%3Aopen+label%3A%22goo
 Si lo usas en un trabajo académico, usa el botón **Cite this repository** de
 GitHub (lee [CITATION.cff](CITATION.cff)) o cita el DOI, que siempre apunta a la versión más reciente:
 
-> Vazquez, F. (2026). *Arma tu biblioteca digital / Build your digital library* (Versión 1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24026123
+> Vázquez Martínez, E. F. (2026). *Arma tu biblioteca digital / Build your digital library* (Versión 1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24026123
 
 ## 🙏 Créditos
 

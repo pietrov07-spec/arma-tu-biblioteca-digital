@@ -137,7 +137,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) and look for issues labeled
 If you use it in academic work, use the **Cite this repository** button on GitHub
 (it reads [CITATION.cff](CITATION.cff)) or cite the DOI, which always points to the latest version:
 
-> Vazquez, F. (2026). *Arma tu biblioteca digital / Build your digital library* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24026123
+> Vázquez Martínez, E. F. (2026). *Arma tu biblioteca digital / Build your digital library* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24026123
 
 ## 🙏 Credits
 
